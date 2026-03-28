@@ -1,0 +1,63 @@
+@font-face {
+  font-family: "Figtree";
+  font-weight: 300 900;
+  font-display: swap;
+  src: url("/assets/fonts/Figtree.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 97 0.005 150;
+    --foreground: 20 0.02 250;
+    --card: 100 0 0;
+    --card-foreground: 20 0.02 250;
+    --popover: 100 0 0;
+    --popover-foreground: 20 0.02 250;
+    --primary: 72 0.18 150;
+    --primary-foreground: 100 0 0;
+    --secondary: 35 0.08 175;
+    --secondary-foreground: 100 0 0;
+    --muted: 93 0.01 150;
+    --muted-foreground: 48 0.03 240;
+    --accent: 85 0.1 150;
+    --accent-foreground: 20 0.02 250;
+    --destructive: 55 0.22 25;
+    --destructive-foreground: 100 0 0;
+    --border: 88 0.02 150;
+    --input: 90 0.01 150;
+    --ring: 72 0.18 150;
+    --radius: 0.75rem;
+    --sidebar-bg: 25 0.05 175;
+    --sidebar-fg: 95 0.01 150;
+    --header-bg: 28 0.06 165;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display;
+  }
+}
